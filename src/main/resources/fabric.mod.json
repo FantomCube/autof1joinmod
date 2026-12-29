@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "autof1",
+	"version": "${version}",
+	"name": "autof1",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/autof1/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"auto.f1.Autof1"
+		],
+		"client": [
+			"auto.f1.client.Autof1Client"
+		]
+	},
+	"mixins": [
+		"autof1.mixins.json",
+		{
+			"config": "autof1.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
